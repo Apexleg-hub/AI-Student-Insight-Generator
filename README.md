@@ -1,12 +1,3 @@
-# AI-Student-Insight-Generator
-
-
-You want your README to explain **what the project does, why it exists, and how to run it**. Think of it as the *user manual + project pitch*.
-
-Based on your code, your project is an **AI-powered student data insight generator**. Here’s a clean, professional README structure you can use.
-
----
-
 # AI Student Insight Generator
 
 An AI-powered data analysis project that transforms student data into meaningful insights using Large Language Models (LLMs).
