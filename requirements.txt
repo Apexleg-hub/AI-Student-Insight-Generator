@@ -1,0 +1,15 @@
+
+
+google-genai
+python-dotenv
+pandas
+numpy
+matplotlib
+seaborn
+PyQt6
+PyQt6-WebEngine
+PyQt6-Charts
+openpyxl
+requests
+pyinstaller
+
